@@ -1,0 +1,30 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Sadahiro, Atsuo",
+      "orcid": "0009-0007-0245-0426"
+    }
+  ],
+  "description": "<p>Standalone exact-rational computational companion to REL-P3 manuscript v1.0.0 (Hexagon 2612.00894v1). Includes 13,676 selected finite checks from S02, S06 and S08, including centered-cell moment identities, conditioned correction pairs, and abstract common-history prefix graphs. Reference JSON certificates are reproduced byte-for-byte. Finite fixtures do not constitute a physical ODE solver, a general collision test, formal proof verification or external human expert peer review. Generative AI was extensively used. Historical priority is not established. The preprint is separately licensed CC BY 4.0.</p>",
+  "keywords": [
+    "vacuum plane waves",
+    "Jacobi transfer",
+    "sequential information",
+    "deterministic noise",
+    "exact rational arithmetic",
+    "reproducibility"
+  ],
+  "language": "eng",
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "identifier": "https://hexagonmath.org/2612.00894v1",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "title": "Computational companion to Sequential auxiliary information for Jacobi transfer recovery: precision and regularity",
+  "upload_type": "software",
+  "version": "1.0.0"
+}
